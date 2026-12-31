@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#f5f7fb">
+  <title>Data Quality | EduVeritas</title><link rel="stylesheet" href="css/style.css">
+  <script src="js/auth.js" defer></script><script src="js/data.js" defer></script><script src="js/script.js" defer></script>
+</head>
+<body data-page="validation">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"><a class="brand" href="index.html"><span class="brand-mark">E</span><span class="brand-copy"><strong>EduVeritas</strong><small>APAAR CONNECT</small></span></a><div class="workspace-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-item" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a>
+        <a class="nav-item" href="students.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20"/><circle cx="9.5" cy="7.5" r="4"/><path d="M20 20v-1.5a4 4 0 0 0-3-3.87"/></svg><span>Student Records</span></a>
+        <a class="nav-item active" href="validation.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg><span>Data Quality</span><span class="nav-dot"></span></a>
+        <a class="nav-item" href="corrections.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 4 4 4L9 19l-5 1 1-5L16 4Z"/><path d="m14 6 4 4"/></svg><span>Corrections &amp; Review</span></a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">✦</span><strong>Demo workspace</strong><p>Checks cover fictional data formats only; duplicate matches need human review.</p></div><div class="profile"><div class="avatar">DE</div><div class="profile-copy"><strong>Demo Evaluator</strong><small>Local demo account</small></div><button class="icon-button profile-menu" data-logout aria-label="Log out" title="Log out">↪</button></div></div>
+    </aside>
+    <main class="main-area"><header class="topbar"><button class="icon-button mobile-menu" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="breadcrumbs"><span>Workspace</span><span class="crumb-divider">/</span><strong>Data Quality</strong></div><div class="topbar-actions"><span class="demo-pill"><span></span> DEMO ENVIRONMENT</span><button class="button button-secondary logout-top" data-logout>Log out</button></div></header>
+      <div class="content-wrap">
+        <div class="page-heading"><div><p class="eyebrow">DATA QUALITY</p><h1>Bulk validation</h1><p class="page-subtitle">Review current shared demo records, format checks, warnings, and possible duplicate identifiers.</p></div><button class="button button-primary" id="validate-all">Validate All Records</button></div>
+        <section class="panel csv-upload-panel" aria-labelledby="csv-upload-title">
+          <div class="panel-heading"><div><h2 id="csv-upload-title">College CSV upload</h2><p>Validate fictional enrolment rows and save the original file and findings to the existing local database.</p></div></div>
+          <form id="csv-upload-form" class="csv-upload-form">
+            <label class="form-field" for="upload-institution">Submitting college
+              <select id="upload-institution" name="institution_id" required><option value="">Loading colleges…</option></select>
+              <small>CSV institution values must identify this selected college by ID, code, or exact name.</small>
+            </label>
+            <label class="form-field" for="student-csv">Student CSV file
+              <input id="student-csv" name="file" type="file" accept=".csv,text/csv" required>
+              <small>UTF-8 CSV only; maximum file size 5 MB. Original row values are kept unchanged.</small>
+            </label>
+            <div class="csv-format-note">
+              <strong>Required columns</strong>
+              <code id="csv-required-columns">Loading CSV format…</code>
+              <small>Use YYYY-MM-DD dates. End date may be blank. Supported statuses: ACTIVE, INACTIVE, COMPLETED. Seat categories: REGULAR, SUPERNUMERARY, NRI, OCI, FN.</small>
+              <small>Simulated ID format rule: <code id="csv-id-pattern">Loading…</code>. This is a demo format check, not official APAAR or identity verification.</small>
+            </div>
+            <button class="button button-primary" id="submit-csv-upload" type="submit" disabled>Validate and save CSV</button>
+            <p class="form-error hidden" id="csv-upload-error" role="alert"></p>
+          </form>
+          <div id="csv-upload-report" class="csv-upload-report hidden" aria-live="polite">
+            <div class="panel-heading csv-report-heading"><div><h3>Upload validation results</h3><p id="csv-upload-batch"></p></div><div class="csv-report-actions"><button class="button button-secondary" id="download-upload-report" type="button">Download results CSV</button><button class="button button-primary" id="import-upload-batch" type="button">Import eligible rows</button></div></div>
+            <div class="quality-stats csv-summary">
+              <article class="quality-stat"><span>Total rows</span><strong id="csv-total-rows">0</strong></article>
+              <article class="quality-stat quality-good"><span>Valid rows</span><strong id="csv-valid-rows">0</strong></article>
+              <article class="quality-stat quality-bad"><span>Rejected (blocking errors)</span><strong id="csv-error-rows">0</strong></article>
+              <article class="quality-stat quality-warn"><span>Warning-only (eligible)</span><strong id="csv-warning-rows">0</strong></article>
+              <article class="quality-stat quality-review"><span>Repeated ID groups</span><strong id="csv-repeated-ids">0</strong></article>
+            </div>
+            <p id="csv-import-status" class="admission-threshold-note" aria-live="polite">Review the counts above before importing. Warning-only rows remain visibly flagged.</p>
+            <p class="error-banner hidden" id="csv-import-error" role="alert"></p>
+            <a class="text-button hidden" id="csv-dashboard-link" href="index.html">Open live admission monitoring →</a>
+            <div class="table-scroll"><table class="student-table issue-table quality-table"><thead><tr><th>CSV ROW</th><th>FIELD</th><th>ISSUE</th><th>SEVERITY</th><th>EXPLANATION</th><th>SUGGESTED CORRECTION</th></tr></thead><tbody id="csv-upload-results"></tbody></table></div>
+          </div>
+          <p class="demo-disclaimer"><span>ⓘ</span> Uploaded rows are stored as submitted, with validation findings linked to a batch. Passing these checks does not verify official identity or an APAAR ID; repeated IDs are review alerts, not fraud findings.</p>
+        </section>
+        <div class="quality-stats">
+          <article class="quality-stat"><span>Total student records</span><strong id="quality-total">0</strong></article>
+          <article class="quality-stat quality-good"><span>Records with no detected issues</span><strong id="quality-valid">0</strong></article>
+          <article class="quality-stat quality-bad"><span>Records containing errors</span><strong id="quality-errors">0</strong></article>
+          <article class="quality-stat quality-warn"><span>Records containing warnings</span><strong id="quality-warnings">0</strong></article>
+          <article class="quality-stat quality-review"><span>Records requiring manual review</span><strong id="quality-manual">0</strong></article>
+          <article class="quality-stat"><span>Duplicate identifier groups</span><strong id="quality-duplicates">0</strong></article>
+        </div>
+        <section class="panel validation-progress-panel" id="validation-progress-panel" aria-live="polite">
+          <div class="progress-heading"><strong id="validation-progress-label">Ready to validate</strong><span id="validation-progress-count">Run a fresh check at any time.</span></div>
+          <div class="quality-progress-track"><span id="validation-progress-bar"></span></div>
+        </section>
+        <section class="panel queue-panel">
+          <div class="records-toolbar"><div class="panel-heading"><div><h2>Validation findings</h2><p id="validation-updated">Results are calculated from the latest shared demo dataset.</p></div></div>
+            <div class="table-controls"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="quality-search" type="search" placeholder="Search findings..." aria-label="Search validation findings"></label><label class="filter-select"><span class="sr-only">Filter data quality records</span><select id="quality-filter"><option value="all">All records &amp; findings</option><option value="valid">Valid records</option><option value="error">Records with errors</option><option value="warning">Records with warnings</option><option value="manual-review">Manual review</option></select></label></div>
+          </div>
+          <div class="table-scroll"><table class="student-table issue-table quality-table"><thead><tr><th>STUDENT REFERENCE</th><th>FIELD</th><th>ISSUE DESCRIPTION</th><th>SEVERITY</th><th>RECOMMENDED ACTION</th><th>RECORD</th></tr></thead><tbody id="validation-results"></tbody></table>
+            <div class="loading-state hidden" id="validation-loading"><span class="spinner"></span><span>Calculating data quality findings…</span></div>
+            <div class="empty-state hidden" id="validation-empty"><span class="empty-icon">✓</span><strong>No findings match these filters</strong><p>Try another filter or search phrase.</p><button class="text-button" id="clear-quality-filters">Clear filters</button></div>
+          </div>
+          <div class="pagination"><span id="quality-result-summary"></span><div class="pagination-controls"><button class="page-button" id="quality-prev" aria-label="Previous findings page">←</button><span class="page-number" id="quality-page-number">1 / 1</span><button class="page-button" id="quality-next" aria-label="Next findings page">→</button></div></div>
+        </section>
+        <section class="panel duplicate-panel"><div class="panel-heading"><div><h2>Duplicate demo identifiers</h2><p>Matching records are shown together for human review only. No records are merged, changed, or removed automatically.</p></div><button class="button button-secondary" id="export-duplicates">Download duplicate summary</button></div><div class="table-scroll"><table class="student-table"><thead><tr><th>IDENTIFIER FIELD</th><th>MATCHING RECORD REFERENCES</th><th>REVIEW STATUS</th></tr></thead><tbody id="duplicate-results"></tbody></table><div class="empty-state duplicate-empty hidden" id="duplicate-empty"><span class="empty-icon">✓</span><strong>No duplicate demo identifiers</strong><p>No matching student references or masked demo identifiers were found.</p></div></div></section>
+        <div class="report-actions"><button class="button button-secondary" id="export-findings">Download validation findings CSV</button><a class="button button-secondary" href="corrections.html">Open correction suggestions →</a></div>
+        <div class="notice-card"><span>ⓘ</span><p><strong>Demo-only checks:</strong> validation checks presence, formats, permitted demo academic values, calendar dates, and repeated fictional identifiers. A matching value is only a possible data-quality mismatch; a passing format check does not confirm real identity, a genuine APAAR ID, institution, or enrollment.</p></div>
+        <p class="error-banner hidden" id="app-error" role="alert"></p>
+      </div>
+    </main>
+  </div><div class="sidebar-backdrop" id="sidebar-backdrop"></div><div class="toast-region" id="toast-region" aria-live="polite"></div>
+</body>
+</html>

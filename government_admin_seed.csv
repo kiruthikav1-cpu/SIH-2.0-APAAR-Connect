@@ -1,0 +1,2 @@
+username,display_name,role,state_scope,institution_id,email,account_status,credential_setup,data_classification
+gov_admin_demo,Demo Government Admin (Fictional),government_admin,ALL,,gov.admin@apaar-demo.example,pending_activation,SET_AT_IMPORT_TIME,FICTIONAL_DEMO_DATA

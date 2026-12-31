@@ -1,0 +1,501 @@
+institution_id,institution_name,state,district,institution_type,institution_code,academic_year,institution_status,data_classification
+SIM-TN-001,Mathikodi School of Business and Management,Tamil Nadu,Karur,Management Institute,FIC-TN-MGT-001,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-002,Ilamoli Institute of Technology,Tamil Nadu,Tenkasi,Engineering College,FIC-TN-ENG-002,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-003,Arulvanam Institute of Management Studies,Tamil Nadu,Thanjavur,Management Institute,FIC-TN-MGT-003,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-004,Kuyilnagar Arts and Science College,Tamil Nadu,Dharmapuri,Arts and Science College,FIC-TN-ASC-004,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-005,Arulmalar Institute of Nursing Sciences,Tamil Nadu,Pudukkottai,Nursing College,FIC-TN-NUR-005,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-006,Kavithara College of Education,Tamil Nadu,Erode,Teacher Education College,FIC-TN-EDU-006,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-007,Velkadal College of Arts and Science,Tamil Nadu,Dindigul,Arts and Science College,FIC-TN-ASC-007,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-008,Mathikadal Teacher Training Institute,Tamil Nadu,Dindigul,Teacher Education College,FIC-TN-EDU-008,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-009,Thirukodi College of Arts and Science,Tamil Nadu,Krishnagiri,Arts and Science College,FIC-TN-ASC-009,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-010,Kuyilkadal College of Engineering,Tamil Nadu,Krishnagiri,Engineering College,FIC-TN-ENG-010,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-011,Kavikodi College of Arts and Science,Tamil Nadu,Dindigul,Arts and Science College,FIC-TN-ASC-011,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-012,Ponchelvam Institute of Technology,Tamil Nadu,Tiruchirappalli,Engineering College,FIC-TN-ENG-012,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-013,Thiruvalai College of Pharmacy,Tamil Nadu,Thoothukudi,Pharmacy College,FIC-TN-PHM-013,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-014,Mathioli College of Engineering and Technology,Tamil Nadu,Erode,Engineering College,FIC-TN-ENG-014,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-015,Mathivanam College of Engineering and Technology,Tamil Nadu,Dharmapuri,Engineering College,FIC-TN-ENG-015,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-016,Velvalai Institute of Pharmaceutical Sciences,Tamil Nadu,Tirupathur,Pharmacy College,FIC-TN-PHM-016,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-017,Thirumozhi Arts and Science College,Tamil Nadu,Thoothukudi,Arts and Science College,FIC-TN-ASC-017,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-018,Thiruchelvam College of Engineering and Technology,Tamil Nadu,Vellore,Engineering College,FIC-TN-ENG-018,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-019,Ilamkodi Institute of Pharmaceutical Sciences,Tamil Nadu,Mayiladuthurai,Pharmacy College,FIC-TN-PHM-019,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-020,Nilavanam Arts and Science College,Tamil Nadu,Madurai,Arts and Science College,FIC-TN-ASC-020,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-021,Mathichelvam College of Arts and Science,Tamil Nadu,Viluppuram,Arts and Science College,FIC-TN-ASC-021,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-022,Kuyilvanam Arts and Science College,Tamil Nadu,Chennai,Arts and Science College,FIC-TN-ASC-022,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-023,Ponoli School of Business and Management,Tamil Nadu,Tiruvallur,Management Institute,FIC-TN-MGT-023,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-024,Kuyiloli Institute of Pharmaceutical Sciences,Tamil Nadu,Tiruvannamalai,Pharmacy College,FIC-TN-PHM-024,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-025,Ilamthara Institute of Technology,Tamil Nadu,Tiruchirappalli,Engineering College,FIC-TN-ENG-025,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-026,Velkodi College of Arts and Science,Tamil Nadu,Virudhunagar,Arts and Science College,FIC-TN-ASC-026,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-027,Kuyilthara College of Engineering,Tamil Nadu,Vellore,Engineering College,FIC-TN-ENG-027,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-028,Velmalar Institute of Technology,Tamil Nadu,Erode,Engineering College,FIC-TN-ENG-028,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-029,Velvanam College of Education,Tamil Nadu,Tirunelveli,Teacher Education College,FIC-TN-EDU-029,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-030,Arulmozhi Arts and Science College,Tamil Nadu,Chengalpattu,Arts and Science College,FIC-TN-ASC-030,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-031,Nilavalai College of Engineering and Technology,Tamil Nadu,Thanjavur,Engineering College,FIC-TN-ENG-031,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-032,Arulkadal School of Law,Tamil Nadu,Chengalpattu,Law College,FIC-TN-LAW-032,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-033,Ponmalar Arts and Science College,Tamil Nadu,Salem,Arts and Science College,FIC-TN-ASC-033,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-034,Thirunagar College of Pharmacy,Tamil Nadu,Tirunelveli,Pharmacy College,FIC-TN-PHM-034,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-035,Velnagar College of Engineering and Technology,Tamil Nadu,Chengalpattu,Engineering College,FIC-TN-ENG-035,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-036,Kavivalai College of Engineering and Technology,Tamil Nadu,Chengalpattu,Engineering College,FIC-TN-ENG-036,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-037,Ponkodi Arts and Science College,Tamil Nadu,Ramanathapuram,Arts and Science College,FIC-TN-ASC-037,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-038,Senthazmalar College of Pharmacy,Tamil Nadu,Perambalur,Pharmacy College,FIC-TN-PHM-038,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-039,Mathimozhi Institute of Polytechnic Studies,Tamil Nadu,Tiruchirappalli,Polytechnic College,FIC-TN-POL-039,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-040,Ilamnagar College of Engineering,Tamil Nadu,Tiruvarur,Engineering College,FIC-TN-ENG-040,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-041,Arulvalai Polytechnic College,Tamil Nadu,Thanjavur,Polytechnic College,FIC-TN-POL-041,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-042,Ponmozhi College of Engineering,Tamil Nadu,Tenkasi,Engineering College,FIC-TN-ENG-042,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-043,Velchelvam Institute of Nursing Sciences,Tamil Nadu,Viluppuram,Nursing College,FIC-TN-NUR-043,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-044,Senthazvalai College of Engineering,Tamil Nadu,Chennai,Engineering College,FIC-TN-ENG-044,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-045,Ponkadal College of Engineering,Tamil Nadu,Tirunelveli,Engineering College,FIC-TN-ENG-045,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-046,Ilammalar College of Engineering,Tamil Nadu,Perambalur,Engineering College,FIC-TN-ENG-046,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-047,Nilathara Arts and Science College,Tamil Nadu,Tiruvallur,Arts and Science College,FIC-TN-ASC-047,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-048,Arulchelvam College of Arts and Science,Tamil Nadu,Thanjavur,Arts and Science College,FIC-TN-ASC-048,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-049,Nilamozhi College of Nursing,Tamil Nadu,Krishnagiri,Nursing College,FIC-TN-NUR-049,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-050,Senthazkodi College of Engineering,Tamil Nadu,Dindigul,Engineering College,FIC-TN-ENG-050,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-051,Ilamvalai College of Engineering,Tamil Nadu,Mayiladuthurai,Engineering College,FIC-TN-ENG-051,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-052,Kuyilmalar Arts and Science College,Tamil Nadu,Coimbatore,Arts and Science College,FIC-TN-ASC-052,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-053,Thirukadal Arts and Science College,Tamil Nadu,Theni,Arts and Science College,FIC-TN-ASC-053,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-054,Ponvanam College of Arts and Science,Tamil Nadu,Krishnagiri,Arts and Science College,FIC-TN-ASC-054,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-055,Kuyilkodi Arts and Science College,Tamil Nadu,Salem,Arts and Science College,FIC-TN-ASC-055,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-056,Kavichelvam College of Engineering and Technology,Tamil Nadu,Coimbatore,Engineering College,FIC-TN-ENG-056,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-057,Senthaznagar Arts and Science College,Tamil Nadu,Tiruvallur,Arts and Science College,FIC-TN-ASC-057,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-058,Ponvalai College of Arts and Science,Tamil Nadu,Chennai,Arts and Science College,FIC-TN-ASC-058,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-059,Kuyilmozhi Teacher Training Institute,Tamil Nadu,Dindigul,Teacher Education College,FIC-TN-EDU-059,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-060,Velthara Institute of Technology,Tamil Nadu,Tiruvannamalai,Engineering College,FIC-TN-ENG-060,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-061,Aruloli College of Law,Tamil Nadu,Vellore,Law College,FIC-TN-LAW-061,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-062,Senthazkadal Institute of Technology,Tamil Nadu,Krishnagiri,Engineering College,FIC-TN-ENG-062,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-063,Mathivalai Arts and Science College,Tamil Nadu,Perambalur,Arts and Science College,FIC-TN-ASC-063,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-064,Arulkodi School of Law,Tamil Nadu,Krishnagiri,Law College,FIC-TN-LAW-064,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-065,Nilachelvam College of Law,Tamil Nadu,Coimbatore,Law College,FIC-TN-LAW-065,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-066,Kavimalar College of Engineering,Tamil Nadu,Tirupathur,Engineering College,FIC-TN-ENG-066,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-067,Thiruvanam Institute of Polytechnic Studies,Tamil Nadu,Vellore,Polytechnic College,FIC-TN-POL-067,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-068,Kavivanam Institute of Technology,Tamil Nadu,Cuddalore,Engineering College,FIC-TN-ENG-068,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-069,Ilammozhi College of Arts and Science,Tamil Nadu,Coimbatore,Arts and Science College,FIC-TN-ASC-069,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-070,Ilamchelvam Institute of Technology,Tamil Nadu,Mayiladuthurai,Engineering College,FIC-TN-ENG-070,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-071,Arulthara College of Engineering,Tamil Nadu,Tiruvarur,Engineering College,FIC-TN-ENG-071,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-072,Senthazchelvam Institute of Management Studies,Tamil Nadu,Dindigul,Management Institute,FIC-TN-MGT-072,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-073,Senthazthara College of Arts and Science,Tamil Nadu,Chengalpattu,Arts and Science College,FIC-TN-ASC-073,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-074,Ilamvanam Arts and Science College,Tamil Nadu,Sivaganga,Arts and Science College,FIC-TN-ASC-074,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-075,Ponnagar School of Law,Tamil Nadu,Vellore,Law College,FIC-TN-LAW-075,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-076,Nilamalar Institute of Technology,Tamil Nadu,Erode,Engineering College,FIC-TN-ENG-076,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-077,Nilanagar Teacher Training Institute,Tamil Nadu,Tiruvarur,Teacher Education College,FIC-TN-EDU-077,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-078,Ilamkadal Institute of Polytechnic Studies,Tamil Nadu,Thoothukudi,Polytechnic College,FIC-TN-POL-078,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-079,Arulnagar Institute of Technology,Tamil Nadu,Tiruppur,Engineering College,FIC-TN-ENG-079,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-080,Nilaoli College of Engineering and Technology,Tamil Nadu,Erode,Engineering College,FIC-TN-ENG-080,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-081,Kuyilvalai School of Business and Management,Tamil Nadu,Ariyalur,Management Institute,FIC-TN-MGT-081,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-082,Senthazvanam Institute of Management Studies,Tamil Nadu,Coimbatore,Management Institute,FIC-TN-MGT-082,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-083,Mathimalar School of Business and Management,Tamil Nadu,Tiruvallur,Management Institute,FIC-TN-MGT-083,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-084,Kavimozhi School of Business and Management,Tamil Nadu,Ariyalur,Management Institute,FIC-TN-MGT-084,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TN-085,Thirumalar College of Arts and Science,Tamil Nadu,Sivaganga,Arts and Science College,FIC-TN-ASC-085,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-086,Velmozhi Arts and Science College,Tamil Nadu,Tiruchirappalli,Arts and Science College,FIC-TN-ASC-086,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-087,Kuyilchelvam Institute of Polytechnic Studies,Tamil Nadu,Kanyakumari,Polytechnic College,FIC-TN-POL-087,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-088,Mathithara Institute of Technology,Tamil Nadu,Kancheepuram,Engineering College,FIC-TN-ENG-088,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-089,Ponthara Teacher Training Institute,Tamil Nadu,Sivaganga,Teacher Education College,FIC-TN-EDU-089,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-090,Senthazmozhi College of Nursing,Tamil Nadu,Kallakurichi,Nursing College,FIC-TN-NUR-090,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-091,Thiruthara Polytechnic College,Tamil Nadu,Tirupathur,Polytechnic College,FIC-TN-POL-091,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-092,Nilakadal Polytechnic College,Tamil Nadu,Dharmapuri,Polytechnic College,FIC-TN-POL-092,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-093,Kavinagar Polytechnic College,Tamil Nadu,Mayiladuthurai,Polytechnic College,FIC-TN-POL-093,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-094,Mathinagar College of Arts and Science,Tamil Nadu,Sivaganga,Arts and Science College,FIC-TN-ASC-094,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-095,Senthazoli College of Arts and Science,Tamil Nadu,Tiruppur,Arts and Science College,FIC-TN-ASC-095,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-096,Veloli Arts and Science College,Tamil Nadu,Tenkasi,Arts and Science College,FIC-TN-ASC-096,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-097,Nilakodi College of Nursing,Tamil Nadu,Perambalur,Nursing College,FIC-TN-NUR-097,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-098,Kavioli College of Arts and Science,Tamil Nadu,Chennai,Arts and Science College,FIC-TN-ASC-098,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-099,Thiruoli Institute of Pharmaceutical Sciences,Tamil Nadu,Theni,Pharmacy College,FIC-TN-PHM-099,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TN-100,Kavikadal College of Law,Tamil Nadu,Kallakurichi,Law College,FIC-TN-LAW-100,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-001,Sreethalam Institute of Technology,Kerala,Kollam,Engineering College,FIC-KL-ENG-001,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-002,Tharakunnu College of Arts and Science,Kerala,Wayanad,Arts and Science College,FIC-KL-ASC-002,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-003,Vanagiri College of Engineering and Technology,Kerala,Ernakulam,Engineering College,FIC-KL-ENG-003,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-004,Karumangalam Institute of Nursing Sciences,Kerala,Kozhikode,Nursing College,FIC-KL-NUR-004,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-005,Jalavayal Arts and Science College,Kerala,Kollam,Arts and Science College,FIC-KL-ASC-005,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-006,Neelathalam Institute of Technology,Kerala,Palakkad,Engineering College,FIC-KL-ENG-006,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-007,Chandrakunnu School of Law,Kerala,Kasaragod,Law College,FIC-KL-LAW-007,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-008,Chandratheeram College of Arts and Science,Kerala,Thrissur,Arts and Science College,FIC-KL-ASC-008,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-009,Vanamangalam College of Arts and Science,Kerala,Kollam,Arts and Science College,FIC-KL-ASC-009,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-010,Jalakayal Institute of Pharmaceutical Sciences,Kerala,Malappuram,Pharmacy College,FIC-KL-PHM-010,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-011,Malapuram College of Engineering and Technology,Kerala,Kasaragod,Engineering College,FIC-KL-ENG-011,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-012,Chandrathalam Polytechnic College,Kerala,Ernakulam,Polytechnic College,FIC-KL-POL-012,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-013,Chandraveedu College of Engineering and Technology,Kerala,Thiruvananthapuram,Engineering College,FIC-KL-ENG-013,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-014,Karuthalam Institute of Technology,Kerala,Alappuzha,Engineering College,FIC-KL-ENG-014,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KL-015,Tharamangalam Arts and Science College,Kerala,Wayanad,Arts and Science College,FIC-KL-ASC-015,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-016,Vanathalam College of Engineering,Kerala,Kozhikode,Engineering College,FIC-KL-ENG-016,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-017,Ambakayal Institute of Polytechnic Studies,Kerala,Thrissur,Polytechnic College,FIC-KL-POL-017,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-018,Malamangalam College of Nursing,Kerala,Kollam,Nursing College,FIC-KL-NUR-018,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KL-019,Hariveedu School of Law,Kerala,Palakkad,Law College,FIC-KL-LAW-019,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-020,Harimangalam Institute of Nursing Sciences,Kerala,Kasaragod,Nursing College,FIC-KL-NUR-020,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-021,Harigiri School of Business and Management,Kerala,Palakkad,Management Institute,FIC-KL-MGT-021,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-022,Neelatheeram Polytechnic College,Kerala,Malappuram,Polytechnic College,FIC-KL-POL-022,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-023,Ambatheeram Arts and Science College,Kerala,Kozhikode,Arts and Science College,FIC-KL-ASC-023,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-024,Tharaveedu Institute of Polytechnic Studies,Kerala,Thiruvananthapuram,Polytechnic College,FIC-KL-POL-024,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-025,Neelagiri College of Arts and Science,Kerala,Kottayam,Arts and Science College,FIC-KL-ASC-025,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-026,Harinilayam Institute of Technology,Kerala,Pathanamthitta,Engineering College,FIC-KL-ENG-026,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-027,Chandramangalam Institute of Technology,Kerala,Kozhikode,Engineering College,FIC-KL-ENG-027,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-028,Neelanilayam Teacher Training Institute,Kerala,Thrissur,Teacher Education College,FIC-KL-EDU-028,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-029,Sreekunnu College of Engineering,Kerala,Kozhikode,Engineering College,FIC-KL-ENG-029,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-030,Tharanilayam College of Pharmacy,Kerala,Pathanamthitta,Pharmacy College,FIC-KL-PHM-030,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KL-031,Haripuram Institute of Pharmaceutical Sciences,Kerala,Wayanad,Pharmacy College,FIC-KL-PHM-031,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-032,Karupuram Teacher Training Institute,Kerala,Pathanamthitta,Teacher Education College,FIC-KL-EDU-032,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-033,Ambakunnu Institute of Polytechnic Studies,Kerala,Wayanad,Polytechnic College,FIC-KL-POL-033,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-034,Malathalam Arts and Science College,Kerala,Kannur,Arts and Science College,FIC-KL-ASC-034,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-035,Vanavayal College of Arts and Science,Kerala,Thrissur,Arts and Science College,FIC-KL-ASC-035,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-036,Karugiri School of Business and Management,Kerala,Kozhikode,Management Institute,FIC-KL-MGT-036,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-037,Jalatheeram College of Arts and Science,Kerala,Kozhikode,Arts and Science College,FIC-KL-ASC-037,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-038,Sreegiri College of Arts and Science,Kerala,Kottayam,Arts and Science College,FIC-KL-ASC-038,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-039,Chandranilayam Polytechnic College,Kerala,Kottayam,Polytechnic College,FIC-KL-POL-039,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-040,Jalamangalam Institute of Management Studies,Kerala,Kollam,Management Institute,FIC-KL-MGT-040,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-041,Ambaveedu Arts and Science College,Kerala,Kozhikode,Arts and Science College,FIC-KL-ASC-041,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-042,Tharakayal School of Business and Management,Kerala,Kozhikode,Management Institute,FIC-KL-MGT-042,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-043,Tharathalam College of Engineering and Technology,Kerala,Kottayam,Engineering College,FIC-KL-ENG-043,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KL-044,Ambathalam Institute of Technology,Kerala,Palakkad,Engineering College,FIC-KL-ENG-044,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-045,Malanilayam College of Law,Kerala,Pathanamthitta,Law College,FIC-KL-LAW-045,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-046,Jalagiri College of Engineering and Technology,Kerala,Alappuzha,Engineering College,FIC-KL-ENG-046,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-047,Malaveedu College of Engineering and Technology,Kerala,Pathanamthitta,Engineering College,FIC-KL-ENG-047,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-048,Ambagiri Institute of Technology,Kerala,Thrissur,Engineering College,FIC-KL-ENG-048,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-049,Haritheeram Institute of Technology,Kerala,Kollam,Engineering College,FIC-KL-ENG-049,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-050,Ambanilayam College of Pharmacy,Kerala,Malappuram,Pharmacy College,FIC-KL-PHM-050,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-051,Neelakayal Teacher Training Institute,Kerala,Palakkad,Teacher Education College,FIC-KL-EDU-051,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-052,Neelakunnu College of Engineering,Kerala,Alappuzha,Engineering College,FIC-KL-ENG-052,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-053,Vananilayam Arts and Science College,Kerala,Thiruvananthapuram,Arts and Science College,FIC-KL-ASC-053,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-054,Vanapuram Arts and Science College,Kerala,Kollam,Arts and Science College,FIC-KL-ASC-054,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-055,Jalanilayam Arts and Science College,Kerala,Kottayam,Arts and Science College,FIC-KL-ASC-055,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-056,Tharapuram Arts and Science College,Kerala,Kozhikode,Arts and Science College,FIC-KL-ASC-056,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-057,Chandravayal Arts and Science College,Kerala,Kozhikode,Arts and Science College,FIC-KL-ASC-057,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-058,Sreekayal Institute of Polytechnic Studies,Kerala,Thrissur,Polytechnic College,FIC-KL-POL-058,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-059,Tharatheeram College of Arts and Science,Kerala,Pathanamthitta,Arts and Science College,FIC-KL-ASC-059,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-060,Sreepuram College of Engineering,Kerala,Thiruvananthapuram,Engineering College,FIC-KL-ENG-060,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-061,Sreevayal Institute of Pharmaceutical Sciences,Kerala,Kollam,Pharmacy College,FIC-KL-PHM-061,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-062,Malakayal Institute of Pharmaceutical Sciences,Kerala,Alappuzha,Pharmacy College,FIC-KL-PHM-062,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-063,Malagiri Arts and Science College,Kerala,Pathanamthitta,Arts and Science College,FIC-KL-ASC-063,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-064,Sreeveedu Arts and Science College,Kerala,Palakkad,Arts and Science College,FIC-KL-ASC-064,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KL-065,Karuveedu Institute of Technology,Kerala,Thiruvananthapuram,Engineering College,FIC-KL-ENG-065,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-066,Neelavayal College of Engineering and Technology,Kerala,Idukki,Engineering College,FIC-KL-ENG-066,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-067,Karunilayam College of Engineering and Technology,Kerala,Wayanad,Engineering College,FIC-KL-ENG-067,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-068,Jalathalam Institute of Management Studies,Kerala,Kottayam,Management Institute,FIC-KL-MGT-068,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-069,Vanakunnu College of Law,Kerala,Alappuzha,Law College,FIC-KL-LAW-069,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-070,Ambapuram School of Law,Kerala,Kollam,Law College,FIC-KL-LAW-070,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-071,Tharavayal College of Nursing,Kerala,Idukki,Nursing College,FIC-KL-NUR-071,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-072,Neelamangalam College of Arts and Science,Kerala,Ernakulam,Arts and Science College,FIC-KL-ASC-072,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-073,Malavayal Institute of Technology,Kerala,Thiruvananthapuram,Engineering College,FIC-KL-ENG-073,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-074,Ambavayal Institute of Management Studies,Kerala,Alappuzha,Management Institute,FIC-KL-MGT-074,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-075,Tharagiri School of Business and Management,Kerala,Alappuzha,Management Institute,FIC-KL-MGT-075,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-076,Chandrakayal Arts and Science College,Kerala,Idukki,Arts and Science College,FIC-KL-ASC-076,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-077,Sreenilayam College of Arts and Science,Kerala,Idukki,Arts and Science College,FIC-KL-ASC-077,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-078,Chandragiri College of Engineering,Kerala,Ernakulam,Engineering College,FIC-KL-ENG-078,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-079,Karukunnu College of Engineering and Technology,Kerala,Pathanamthitta,Engineering College,FIC-KL-ENG-079,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-080,Jalaveedu Teacher Training Institute,Kerala,Kollam,Teacher Education College,FIC-KL-EDU-080,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-081,Karukayal College of Law,Kerala,Idukki,Law College,FIC-KL-LAW-081,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-082,Karutheeram Institute of Technology,Kerala,Kottayam,Engineering College,FIC-KL-ENG-082,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-083,Chandrapuram Institute of Technology,Kerala,Thiruvananthapuram,Engineering College,FIC-KL-ENG-083,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-084,Jalapuram College of Arts and Science,Kerala,Wayanad,Arts and Science College,FIC-KL-ASC-084,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-085,Neelapuram College of Education,Kerala,Kollam,Teacher Education College,FIC-KL-EDU-085,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KL-086,Vanatheeram Institute of Pharmaceutical Sciences,Kerala,Malappuram,Pharmacy College,FIC-KL-PHM-086,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-087,Karuvayal Institute of Nursing Sciences,Kerala,Kottayam,Nursing College,FIC-KL-NUR-087,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KL-088,Malatheeram Arts and Science College,Kerala,Thrissur,Arts and Science College,FIC-KL-ASC-088,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-089,Neelaveedu Institute of Technology,Kerala,Idukki,Engineering College,FIC-KL-ENG-089,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-090,Vanakayal College of Engineering and Technology,Kerala,Ernakulam,Engineering College,FIC-KL-ENG-090,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-091,Jalakunnu College of Engineering,Kerala,Kozhikode,Engineering College,FIC-KL-ENG-091,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-092,Ambamangalam Institute of Management Studies,Kerala,Thrissur,Management Institute,FIC-KL-MGT-092,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-093,Sreetheeram College of Arts and Science,Kerala,Alappuzha,Arts and Science College,FIC-KL-ASC-093,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-094,Vanaveedu Arts and Science College,Kerala,Kasaragod,Arts and Science College,FIC-KL-ASC-094,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-095,Sreemangalam Arts and Science College,Kerala,Kannur,Arts and Science College,FIC-KL-ASC-095,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-096,Harithalam Arts and Science College,Kerala,Wayanad,Arts and Science College,FIC-KL-ASC-096,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-097,Harivayal Institute of Polytechnic Studies,Kerala,Idukki,Polytechnic College,FIC-KL-POL-097,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-098,Malakunnu Arts and Science College,Kerala,Thrissur,Arts and Science College,FIC-KL-ASC-098,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-099,Harikunnu College of Engineering and Technology,Kerala,Kollam,Engineering College,FIC-KL-ENG-099,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KL-100,Harikayal Teacher Training Institute,Kerala,Kasaragod,Teacher Education College,FIC-KL-EDU-100,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-001,Arunapeta College of Pharmacy,Andhra Pradesh,Anakapalli,Pharmacy College,FIC-AP-PHM-001,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-002,Hemagunta Teacher Training Institute,Andhra Pradesh,Vizianagaram,Teacher Education College,FIC-AP-EDU-002,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-003,Dhanyacherla Arts and Science College,Andhra Pradesh,Kakinada,Arts and Science College,FIC-AP-ASC-003,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-004,Gowripalli Arts and Science College,Andhra Pradesh,Annamayya,Arts and Science College,FIC-AP-ASC-004,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-005,Kiranpudi Arts and Science College,Andhra Pradesh,Prakasam,Arts and Science College,FIC-AP-ASC-005,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-006,Arunavada Institute of Management Studies,Andhra Pradesh,Sri Sathya Sai,Management Institute,FIC-AP-MGT-006,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-007,Jayagunta College of Arts and Science,Andhra Pradesh,Prakasam,Arts and Science College,FIC-AP-ASC-007,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-008,Dhanyapeta School of Business and Management,Andhra Pradesh,Kakinada,Management Institute,FIC-AP-MGT-008,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-009,Chaitravaram Institute of Technology,Andhra Pradesh,Guntur,Engineering College,FIC-AP-ENG-009,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-010,Jayapuram College of Nursing,Andhra Pradesh,Annamayya,Nursing College,FIC-AP-NUR-010,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-011,Hemapuram Institute of Technology,Andhra Pradesh,NTR,Engineering College,FIC-AP-ENG-011,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-012,Arunapuram College of Education,Andhra Pradesh,Sri Sathya Sai,Teacher Education College,FIC-AP-EDU-012,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-013,Saralakota Institute of Nursing Sciences,Andhra Pradesh,Bapatla,Nursing College,FIC-AP-NUR-013,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-014,Chaitravada Arts and Science College,Andhra Pradesh,Bapatla,Arts and Science College,FIC-AP-ASC-014,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-015,Saralakonda Arts and Science College,Andhra Pradesh,Eluru,Arts and Science College,FIC-AP-ASC-015,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-016,Jayapalli College of Arts and Science,Andhra Pradesh,Anakapalli,Arts and Science College,FIC-AP-ASC-016,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-017,Bhanupuram Polytechnic College,Andhra Pradesh,Chittoor,Polytechnic College,FIC-AP-POL-017,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-018,Kiranvada Teacher Training Institute,Andhra Pradesh,Anakapalli,Teacher Education College,FIC-AP-EDU-018,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-AP-019,Hemapeta Arts and Science College,Andhra Pradesh,Parvathipuram Manyam,Arts and Science College,FIC-AP-ASC-019,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-020,Mohanavada College of Engineering,Andhra Pradesh,Annamayya,Engineering College,FIC-AP-ENG-020,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-021,Gowrikota Institute of Nursing Sciences,Andhra Pradesh,Prakasam,Nursing College,FIC-AP-NUR-021,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-022,Bhanugunta School of Law,Andhra Pradesh,Tirupati,Law College,FIC-AP-LAW-022,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-AP-023,Dhanyakota School of Law,Andhra Pradesh,Alluri Sitarama Raju,Law College,FIC-AP-LAW-023,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-024,Bhanupalli College of Nursing,Andhra Pradesh,Kakinada,Nursing College,FIC-AP-NUR-024,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-025,Mohanakota College of Pharmacy,Andhra Pradesh,Tirupati,Pharmacy College,FIC-AP-PHM-025,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-026,Saralapuram College of Arts and Science,Andhra Pradesh,Vizianagaram,Arts and Science College,FIC-AP-ASC-026,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-027,Kirankonda Institute of Pharmaceutical Sciences,Andhra Pradesh,Anantapur,Pharmacy College,FIC-AP-PHM-027,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-028,Jayakota Arts and Science College,Andhra Pradesh,Anakapalli,Arts and Science College,FIC-AP-ASC-028,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-029,Jayavada College of Arts and Science,Andhra Pradesh,Eluru,Arts and Science College,FIC-AP-ASC-029,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-030,Dhanyavada College of Engineering and Technology,Andhra Pradesh,Vizianagaram,Engineering College,FIC-AP-ENG-030,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-031,Jayapeta College of Pharmacy,Andhra Pradesh,Palnadu,Pharmacy College,FIC-AP-PHM-031,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-032,Mohanakonda Arts and Science College,Andhra Pradesh,Nandyal,Arts and Science College,FIC-AP-ASC-032,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-033,Gowrigunta College of Engineering and Technology,Andhra Pradesh,Bapatla,Engineering College,FIC-AP-ENG-033,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-034,Gowrivada Institute of Polytechnic Studies,Andhra Pradesh,Eluru,Polytechnic College,FIC-AP-POL-034,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-035,Saralavada College of Engineering and Technology,Andhra Pradesh,Alluri Sitarama Raju,Engineering College,FIC-AP-ENG-035,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-036,Dhanyagunta Institute of Technology,Andhra Pradesh,Konaseema,Engineering College,FIC-AP-ENG-036,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-037,Jayakonda Institute of Technology,Andhra Pradesh,Bapatla,Engineering College,FIC-AP-ENG-037,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-038,Gowripudi Institute of Technology,Andhra Pradesh,Alluri Sitarama Raju,Engineering College,FIC-AP-ENG-038,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-039,Saralapudi Institute of Technology,Andhra Pradesh,Sri Sathya Sai,Engineering College,FIC-AP-ENG-039,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-040,Gowricherla School of Business and Management,Andhra Pradesh,East Godavari,Management Institute,FIC-AP-MGT-040,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-041,Bhanukonda Arts and Science College,Andhra Pradesh,Parvathipuram Manyam,Arts and Science College,FIC-AP-ASC-041,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-042,Bhanucherla School of Law,Andhra Pradesh,Alluri Sitarama Raju,Law College,FIC-AP-LAW-042,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-043,Dhanyapudi College of Engineering,Andhra Pradesh,Konaseema,Engineering College,FIC-AP-ENG-043,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-044,Hemavaram Institute of Technology,Andhra Pradesh,Konaseema,Engineering College,FIC-AP-ENG-044,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-045,Mohanagunta College of Engineering and Technology,Andhra Pradesh,Anakapalli,Engineering College,FIC-AP-ENG-045,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-046,Mohanacherla Arts and Science College,Andhra Pradesh,Kurnool,Arts and Science College,FIC-AP-ASC-046,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-047,Kiranpuram Institute of Polytechnic Studies,Andhra Pradesh,Anantapur,Polytechnic College,FIC-AP-POL-047,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-048,Saralacherla Arts and Science College,Andhra Pradesh,Visakhapatnam,Arts and Science College,FIC-AP-ASC-048,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-049,Saralavaram College of Engineering,Andhra Pradesh,Sri Potti Sriramulu Nellore,Engineering College,FIC-AP-ENG-049,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-050,Hemavada College of Law,Andhra Pradesh,Bapatla,Law College,FIC-AP-LAW-050,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-051,Kirancherla College of Engineering and Technology,Andhra Pradesh,Alluri Sitarama Raju,Engineering College,FIC-AP-ENG-051,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-052,Dhanyapuram College of Arts and Science,Andhra Pradesh,Tirupati,Arts and Science College,FIC-AP-ASC-052,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-AP-053,Kirankota Institute of Pharmaceutical Sciences,Andhra Pradesh,Chittoor,Pharmacy College,FIC-AP-PHM-053,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-054,Mohanapeta Institute of Polytechnic Studies,Andhra Pradesh,Kurnool,Polytechnic College,FIC-AP-POL-054,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-055,Chaitracherla College of Engineering,Andhra Pradesh,Kakinada,Engineering College,FIC-AP-ENG-055,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-056,Chaitrapudi College of Arts and Science,Andhra Pradesh,Palnadu,Arts and Science College,FIC-AP-ASC-056,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-057,Dhanyapalli Teacher Training Institute,Andhra Pradesh,Kakinada,Teacher Education College,FIC-AP-EDU-057,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-AP-058,Bhanupeta Institute of Management Studies,Andhra Pradesh,Guntur,Management Institute,FIC-AP-MGT-058,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-059,Chaitrapeta College of Engineering,Andhra Pradesh,Guntur,Engineering College,FIC-AP-ENG-059,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-060,Arunapudi College of Arts and Science,Andhra Pradesh,West Godavari,Arts and Science College,FIC-AP-ASC-060,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-061,Mohanapudi College of Arts and Science,Andhra Pradesh,Prakasam,Arts and Science College,FIC-AP-ASC-061,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-062,Hemacherla College of Engineering and Technology,Andhra Pradesh,Alluri Sitarama Raju,Engineering College,FIC-AP-ENG-062,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-063,Gowripuram Teacher Training Institute,Andhra Pradesh,Annamayya,Teacher Education College,FIC-AP-EDU-063,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-064,Arunakonda Arts and Science College,Andhra Pradesh,Kakinada,Arts and Science College,FIC-AP-ASC-064,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-065,Chaitragunta College of Law,Andhra Pradesh,Krishna,Law College,FIC-AP-LAW-065,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-066,Arunapalli College of Arts and Science,Andhra Pradesh,West Godavari,Arts and Science College,FIC-AP-ASC-066,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-067,Dhanyavaram College of Nursing,Andhra Pradesh,Sri Sathya Sai,Nursing College,FIC-AP-NUR-067,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-068,Kiranpeta Arts and Science College,Andhra Pradesh,Sri Potti Sriramulu Nellore,Arts and Science College,FIC-AP-ASC-068,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-069,Gowrivaram College of Engineering and Technology,Andhra Pradesh,Nandyal,Engineering College,FIC-AP-ENG-069,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-070,Jayavaram Teacher Training Institute,Andhra Pradesh,Bapatla,Teacher Education College,FIC-AP-EDU-070,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-071,Arunacherla College of Arts and Science,Andhra Pradesh,Vizianagaram,Arts and Science College,FIC-AP-ASC-071,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-072,Chaitrakota Institute of Technology,Andhra Pradesh,Tirupati,Engineering College,FIC-AP-ENG-072,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-073,Jayacherla Arts and Science College,Andhra Pradesh,Prakasam,Arts and Science College,FIC-AP-ASC-073,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-074,Saralapeta College of Engineering and Technology,Andhra Pradesh,YSR Kadapa,Engineering College,FIC-AP-ENG-074,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-075,Kiranvaram Arts and Science College,Andhra Pradesh,Palnadu,Arts and Science College,FIC-AP-ASC-075,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-076,Arunakota Institute of Technology,Andhra Pradesh,Krishna,Engineering College,FIC-AP-ENG-076,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-077,Arunavaram School of Law,Andhra Pradesh,Eluru,Law College,FIC-AP-LAW-077,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-078,Gowrikonda Institute of Polytechnic Studies,Andhra Pradesh,Chittoor,Polytechnic College,FIC-AP-POL-078,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-079,Mohanavaram Arts and Science College,Andhra Pradesh,West Godavari,Arts and Science College,FIC-AP-ASC-079,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-080,Mohanapuram College of Engineering,Andhra Pradesh,Konaseema,Engineering College,FIC-AP-ENG-080,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-081,Saralagunta Polytechnic College,Andhra Pradesh,Kakinada,Polytechnic College,FIC-AP-POL-081,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-AP-082,Chaitrapuram College of Engineering,Andhra Pradesh,Palnadu,Engineering College,FIC-AP-ENG-082,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-083,Bhanuvada School of Business and Management,Andhra Pradesh,Palnadu,Management Institute,FIC-AP-MGT-083,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-084,Arunagunta College of Pharmacy,Andhra Pradesh,East Godavari,Pharmacy College,FIC-AP-PHM-084,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-085,Hemapalli College of Arts and Science,Andhra Pradesh,Krishna,Arts and Science College,FIC-AP-ASC-085,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-086,Kirangunta College of Engineering and Technology,Andhra Pradesh,Alluri Sitarama Raju,Engineering College,FIC-AP-ENG-086,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-AP-087,Bhanukota College of Arts and Science,Andhra Pradesh,Anantapur,Arts and Science College,FIC-AP-ASC-087,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-088,Hemapudi School of Business and Management,Andhra Pradesh,Srikakulam,Management Institute,FIC-AP-MGT-088,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-089,Hemakonda Institute of Pharmaceutical Sciences,Andhra Pradesh,Bapatla,Pharmacy College,FIC-AP-PHM-089,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-090,Dhanyakonda Arts and Science College,Andhra Pradesh,NTR,Arts and Science College,FIC-AP-ASC-090,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-091,Mohanapalli College of Engineering,Andhra Pradesh,Chittoor,Engineering College,FIC-AP-ENG-091,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-092,Chaitrapalli Institute of Technology,Andhra Pradesh,Vizianagaram,Engineering College,FIC-AP-ENG-092,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-093,Hemakota Institute of Management Studies,Andhra Pradesh,Kakinada,Management Institute,FIC-AP-MGT-093,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-094,Bhanuvaram College of Engineering and Technology,Andhra Pradesh,Chittoor,Engineering College,FIC-AP-ENG-094,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-095,Bhanupudi Polytechnic College,Andhra Pradesh,Krishna,Polytechnic College,FIC-AP-POL-095,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-096,Chaitrakonda Arts and Science College,Andhra Pradesh,Alluri Sitarama Raju,Arts and Science College,FIC-AP-ASC-096,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-097,Gowripeta School of Business and Management,Andhra Pradesh,Vizianagaram,Management Institute,FIC-AP-MGT-097,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-098,Kiranpalli Institute of Polytechnic Studies,Andhra Pradesh,Bapatla,Polytechnic College,FIC-AP-POL-098,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-AP-099,Jayapudi Institute of Technology,Andhra Pradesh,Nandyal,Engineering College,FIC-AP-ENG-099,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-AP-100,Saralapalli College of Engineering and Technology,Andhra Pradesh,Sri Sathya Sai,Engineering College,FIC-AP-ENG-100,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-001,Shimshakote College of Arts and Science,Karnataka,Davanagere,Arts and Science College,FIC-KA-ASC-001,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-002,Netragiri College of Pharmacy,Karnataka,Dharwad,Pharmacy College,FIC-KA-PHM-002,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-003,Varadapura School of Business and Management,Karnataka,Shivamogga,Management Institute,FIC-KA-MGT-003,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-004,Kapilabetta Arts and Science College,Karnataka,Kolar,Arts and Science College,FIC-KA-ASC-004,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KA-005,Sahyamane College of Arts and Science,Karnataka,Belagavi,Arts and Science College,FIC-KA-ASC-005,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-006,Netrakote College of Arts and Science,Karnataka,Dakshina Kannada,Arts and Science College,FIC-KA-ASC-006,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-007,Sahyasandra College of Pharmacy,Karnataka,Dharwad,Pharmacy College,FIC-KA-PHM-007,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-008,Bhimanadu College of Engineering and Technology,Karnataka,Ramanagara,Engineering College,FIC-KA-ENG-008,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KA-009,Netrakere College of Law,Karnataka,Davanagere,Law College,FIC-KA-LAW-009,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-010,Rangamane Institute of Management Studies,Karnataka,Bidar,Management Institute,FIC-KA-MGT-010,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-011,Shimshagudda College of Arts and Science,Karnataka,Kalaburagi,Arts and Science College,FIC-KA-ASC-011,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-012,Sahyagudda College of Education,Karnataka,Chikkaballapur,Teacher Education College,FIC-KA-EDU-012,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-013,Surabhigiri Arts and Science College,Karnataka,Chitradurga,Arts and Science College,FIC-KA-ASC-013,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-014,Surabhisandra Institute of Technology,Karnataka,Mandya,Engineering College,FIC-KA-ENG-014,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-015,Bhimakere College of Arts and Science,Karnataka,Chikkaballapur,Arts and Science College,FIC-KA-ASC-015,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-016,Sahyakere College of Engineering and Technology,Karnataka,Vijayanagara,Engineering College,FIC-KA-ENG-016,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-017,Kodavakere College of Engineering,Karnataka,Kolar,Engineering College,FIC-KA-ENG-017,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-018,Surabhibetta College of Engineering and Technology,Karnataka,Hassan,Engineering College,FIC-KA-ENG-018,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-019,Sahyapura Polytechnic College,Karnataka,Ramanagara,Polytechnic College,FIC-KA-POL-019,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-020,Surabhinadu College of Engineering,Karnataka,Mysuru,Engineering College,FIC-KA-ENG-020,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-021,Surabhipura College of Law,Karnataka,Kalaburagi,Law College,FIC-KA-LAW-021,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-022,Rangagudda School of Law,Karnataka,Vijayapura,Law College,FIC-KA-LAW-022,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-023,Rangapura College of Pharmacy,Karnataka,Mandya,Pharmacy College,FIC-KA-PHM-023,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KA-024,Kodavabetta Arts and Science College,Karnataka,Mandya,Arts and Science College,FIC-KA-ASC-024,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-025,Varadamane College of Engineering,Karnataka,Dharwad,Engineering College,FIC-KA-ENG-025,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KA-026,Rangakote College of Engineering and Technology,Karnataka,Chikkaballapur,Engineering College,FIC-KA-ENG-026,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-027,Netranadu Institute of Management Studies,Karnataka,Uttara Kannada,Management Institute,FIC-KA-MGT-027,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-028,Shimshapura Institute of Technology,Karnataka,Tumakuru,Engineering College,FIC-KA-ENG-028,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-029,Surabhikere College of Education,Karnataka,Chikkamagaluru,Teacher Education College,FIC-KA-EDU-029,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-030,Kapilakote Arts and Science College,Karnataka,Shivamogga,Arts and Science College,FIC-KA-ASC-030,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-031,Tungabetta Arts and Science College,Karnataka,Chikkamagaluru,Arts and Science College,FIC-KA-ASC-031,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-032,Kodavahalli College of Engineering and Technology,Karnataka,Vijayapura,Engineering College,FIC-KA-ENG-032,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-033,Kapilamane College of Arts and Science,Karnataka,Bengaluru Urban,Arts and Science College,FIC-KA-ASC-033,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-034,Surabhigudda College of Pharmacy,Karnataka,Tumakuru,Pharmacy College,FIC-KA-PHM-034,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-035,Tungamane College of Engineering,Karnataka,Koppal,Engineering College,FIC-KA-ENG-035,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-036,Kapilahalli Arts and Science College,Karnataka,Bengaluru Urban,Arts and Science College,FIC-KA-ASC-036,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-037,Bhimahalli College of Engineering and Technology,Karnataka,Kalaburagi,Engineering College,FIC-KA-ENG-037,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-038,Rangasandra Institute of Management Studies,Karnataka,Vijayanagara,Management Institute,FIC-KA-MGT-038,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-039,Netrasandra Institute of Pharmaceutical Sciences,Karnataka,Chikkaballapur,Pharmacy College,FIC-KA-PHM-039,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-040,Kapilasandra College of Arts and Science,Karnataka,Gadag,Arts and Science College,FIC-KA-ASC-040,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-041,Tungapura Arts and Science College,Karnataka,Bagalkot,Arts and Science College,FIC-KA-ASC-041,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-042,Shimshasandra College of Arts and Science,Karnataka,Ballari,Arts and Science College,FIC-KA-ASC-042,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-043,Bhimamane Institute of Nursing Sciences,Karnataka,Dakshina Kannada,Nursing College,FIC-KA-NUR-043,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-044,Kodavapura College of Engineering and Technology,Karnataka,Davanagere,Engineering College,FIC-KA-ENG-044,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-045,Bhimabetta College of Arts and Science,Karnataka,Haveri,Arts and Science College,FIC-KA-ASC-045,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-046,Kapilakere Institute of Management Studies,Karnataka,Bagalkot,Management Institute,FIC-KA-MGT-046,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-047,Sahyabetta College of Engineering and Technology,Karnataka,Dharwad,Engineering College,FIC-KA-ENG-047,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-048,Varadanadu College of Pharmacy,Karnataka,Dharwad,Pharmacy College,FIC-KA-PHM-048,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-049,Rangabetta Teacher Training Institute,Karnataka,Gadag,Teacher Education College,FIC-KA-EDU-049,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-050,Bhimasandra College of Engineering and Technology,Karnataka,Vijayanagara,Engineering College,FIC-KA-ENG-050,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-051,Varadabetta College of Engineering and Technology,Karnataka,Haveri,Engineering College,FIC-KA-ENG-051,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-052,Tungakere College of Arts and Science,Karnataka,Raichur,Arts and Science College,FIC-KA-ASC-052,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-053,Shimshabetta College of Arts and Science,Karnataka,Yadgir,Arts and Science College,FIC-KA-ASC-053,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-054,Sahyagiri Institute of Polytechnic Studies,Karnataka,Dakshina Kannada,Polytechnic College,FIC-KA-POL-054,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-055,Kodavanadu College of Nursing,Karnataka,Ramanagara,Nursing College,FIC-KA-NUR-055,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-056,Sahyahalli Institute of Technology,Karnataka,Yadgir,Engineering College,FIC-KA-ENG-056,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-057,Shimshahalli College of Engineering,Karnataka,Belagavi,Engineering College,FIC-KA-ENG-057,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-058,Shimshamane College of Engineering and Technology,Karnataka,Bidar,Engineering College,FIC-KA-ENG-058,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-059,Varadakere College of Arts and Science,Karnataka,Chikkamagaluru,Arts and Science College,FIC-KA-ASC-059,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-060,Netrahalli Arts and Science College,Karnataka,Koppal,Arts and Science College,FIC-KA-ASC-060,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-061,Varadagudda School of Law,Karnataka,Bidar,Law College,FIC-KA-LAW-061,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-062,Rangagiri School of Law,Karnataka,Mysuru,Law College,FIC-KA-LAW-062,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KA-063,Netrabetta Arts and Science College,Karnataka,Udupi,Arts and Science College,FIC-KA-ASC-063,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-064,Sahyanadu Arts and Science College,Karnataka,Bengaluru Urban,Arts and Science College,FIC-KA-ASC-064,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-065,Kodavagiri School of Business and Management,Karnataka,Kalaburagi,Management Institute,FIC-KA-MGT-065,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-066,Kapilagudda College of Engineering and Technology,Karnataka,Bengaluru Rural,Engineering College,FIC-KA-ENG-066,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-067,Kodavagudda College of Engineering and Technology,Karnataka,Kolar,Engineering College,FIC-KA-ENG-067,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-068,Kapilapura College of Engineering and Technology,Karnataka,Kalaburagi,Engineering College,FIC-KA-ENG-068,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-069,Varadakote Institute of Polytechnic Studies,Karnataka,Chikkamagaluru,Polytechnic College,FIC-KA-POL-069,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-070,Tungahalli College of Education,Karnataka,Bidar,Teacher Education College,FIC-KA-EDU-070,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KA-071,Rangakere College of Engineering,Karnataka,Raichur,Engineering College,FIC-KA-ENG-071,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-072,Ranganadu Polytechnic College,Karnataka,Mysuru,Polytechnic College,FIC-KA-POL-072,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-073,Shimshanadu College of Engineering,Karnataka,Udupi,Engineering College,FIC-KA-ENG-073,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-074,Kodavakote School of Business and Management,Karnataka,Chamarajanagar,Management Institute,FIC-KA-MGT-074,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-075,Netrapura College of Arts and Science,Karnataka,Udupi,Arts and Science College,FIC-KA-ASC-075,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-KA-076,Tungagiri Polytechnic College,Karnataka,Bengaluru Rural,Polytechnic College,FIC-KA-POL-076,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-077,Kodavasandra School of Law,Karnataka,Bagalkot,Law College,FIC-KA-LAW-077,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-078,Netragudda Institute of Technology,Karnataka,Ballari,Engineering College,FIC-KA-ENG-078,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-079,Shimshagiri Arts and Science College,Karnataka,Kalaburagi,Arts and Science College,FIC-KA-ASC-079,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-080,Surabhihalli College of Engineering,Karnataka,Ballari,Engineering College,FIC-KA-ENG-080,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-081,Surabhimane College of Arts and Science,Karnataka,Bengaluru Rural,Arts and Science College,FIC-KA-ASC-081,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-082,Varadagiri Arts and Science College,Karnataka,Uttara Kannada,Arts and Science College,FIC-KA-ASC-082,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-083,Bhimapura Arts and Science College,Karnataka,Vijayanagara,Arts and Science College,FIC-KA-ASC-083,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-084,Kodavamane Arts and Science College,Karnataka,Vijayanagara,Arts and Science College,FIC-KA-ASC-084,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-085,Varadahalli Arts and Science College,Karnataka,Vijayanagara,Arts and Science College,FIC-KA-ASC-085,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-086,Kapilanadu Institute of Pharmaceutical Sciences,Karnataka,Bengaluru Urban,Pharmacy College,FIC-KA-PHM-086,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-087,Shimshakere Teacher Training Institute,Karnataka,Ballari,Teacher Education College,FIC-KA-EDU-087,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-088,Netramane Institute of Nursing Sciences,Karnataka,Mysuru,Nursing College,FIC-KA-NUR-088,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-089,Bhimakote Polytechnic College,Karnataka,Bagalkot,Polytechnic College,FIC-KA-POL-089,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-090,Tungakote College of Engineering,Karnataka,Koppal,Engineering College,FIC-KA-ENG-090,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-091,Tungasandra College of Education,Karnataka,Vijayapura,Teacher Education College,FIC-KA-EDU-091,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-092,Tungagudda School of Business and Management,Karnataka,Bagalkot,Management Institute,FIC-KA-MGT-092,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-093,Kapilagiri Institute of Polytechnic Studies,Karnataka,Yadgir,Polytechnic College,FIC-KA-POL-093,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-094,Bhimagudda College of Arts and Science,Karnataka,Kolar,Arts and Science College,FIC-KA-ASC-094,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-095,Sahyakote College of Engineering and Technology,Karnataka,Chikkaballapur,Engineering College,FIC-KA-ENG-095,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-096,Surabhikote College of Engineering,Karnataka,Tumakuru,Engineering College,FIC-KA-ENG-096,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-097,Bhimagiri Institute of Polytechnic Studies,Karnataka,Dakshina Kannada,Polytechnic College,FIC-KA-POL-097,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-098,Rangahalli College of Nursing,Karnataka,Davanagere,Nursing College,FIC-KA-NUR-098,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-099,Varadasandra College of Engineering and Technology,Karnataka,Koppal,Engineering College,FIC-KA-ENG-099,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-KA-100,Tunganadu College of Nursing,Karnataka,Chikkaballapur,Nursing College,FIC-KA-NUR-100,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-001,Rajapet College of Engineering and Technology,Telangana,Jogulamba Gadwal,Engineering College,FIC-TG-ENG-001,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-002,Musikunta College of Engineering,Telangana,Siddipet,Engineering College,FIC-TG-ENG-002,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-003,Rajavanam Institute of Management Studies,Telangana,Siddipet,Management Institute,FIC-TG-MGT-003,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-004,Sagarakonda School of Law,Telangana,Khammam,Law College,FIC-TG-LAW-004,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-005,Sagaranagaram Institute of Polytechnic Studies,Telangana,Vikarabad,Polytechnic College,FIC-TG-POL-005,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-006,Manjiragadda Institute of Management Studies,Telangana,Bhadradri Kothagudem,Management Institute,FIC-TG-MGT-006,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-007,Musithanda Arts and Science College,Telangana,Jayashankar Bhupalpally,Arts and Science College,FIC-TG-ASC-007,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-008,Bhuvanapalem School of Business and Management,Telangana,Yadadri Bhuvanagiri,Management Institute,FIC-TG-MGT-008,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-009,Sagarapalem Arts and Science College,Telangana,Jangaon,Arts and Science College,FIC-TG-ASC-009,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-010,Bhuvanakonda College of Nursing,Telangana,Jogulamba Gadwal,Nursing College,FIC-TG-NUR-010,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-011,Godaripet Polytechnic College,Telangana,Nagarkurnool,Polytechnic College,FIC-TG-POL-011,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-012,Telukonda Institute of Technology,Telangana,Siddipet,Engineering College,FIC-TG-ENG-012,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-013,Nallamalasaradhi College of Engineering and Technology,Telangana,Warangal,Engineering College,FIC-TG-ENG-013,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-014,Sagarasaradhi School of Law,Telangana,Nirmal,Law College,FIC-TG-LAW-014,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-015,Teluvanam Polytechnic College,Telangana,Suryapet,Polytechnic College,FIC-TG-POL-015,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-016,Sagarakunta College of Arts and Science,Telangana,Rajanna Sircilla,Arts and Science College,FIC-TG-ASC-016,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-017,Peddisaradhi College of Arts and Science,Telangana,Jangaon,Arts and Science College,FIC-TG-ASC-017,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-018,Musigadda College of Arts and Science,Telangana,Yadadri Bhuvanagiri,Arts and Science College,FIC-TG-ASC-018,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-019,Nallamalavanam Institute of Technology,Telangana,Jangaon,Engineering College,FIC-TG-ENG-019,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-020,Bhuvanasaradhi College of Pharmacy,Telangana,Yadadri Bhuvanagiri,Pharmacy College,FIC-TG-PHM-020,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-021,Nallamalakonda College of Education,Telangana,Sangareddy,Teacher Education College,FIC-TG-EDU-021,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-022,Bhuvanapet College of Arts and Science,Telangana,Jagtial,Arts and Science College,FIC-TG-ASC-022,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-023,Bhuvanathanda Institute of Polytechnic Studies,Telangana,Sangareddy,Polytechnic College,FIC-TG-POL-023,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-024,Sagaragadda Institute of Polytechnic Studies,Telangana,Rangareddy,Polytechnic College,FIC-TG-POL-024,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-025,Nallamalagadda Institute of Nursing Sciences,Telangana,Yadadri Bhuvanagiri,Nursing College,FIC-TG-NUR-025,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-026,Manjirapet School of Law,Telangana,Rangareddy,Law College,FIC-TG-LAW-026,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-027,Godarisaradhi Arts and Science College,Telangana,Nizamabad,Arts and Science College,FIC-TG-ASC-027,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-028,Telunagaram College of Engineering,Telangana,Mulugu,Engineering College,FIC-TG-ENG-028,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-029,Peddinagaram College of Arts and Science,Telangana,Jayashankar Bhupalpally,Arts and Science College,FIC-TG-ASC-029,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-030,Telupet School of Law,Telangana,Rajanna Sircilla,Law College,FIC-TG-LAW-030,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-031,Kinnerathanda Institute of Management Studies,Telangana,Kamareddy,Management Institute,FIC-TG-MGT-031,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-032,Telusaradhi College of Arts and Science,Telangana,Mulugu,Arts and Science College,FIC-TG-ASC-032,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-033,Rajaguda College of Education,Telangana,Peddapalli,Teacher Education College,FIC-TG-EDU-033,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-034,Manjiraguda College of Arts and Science,Telangana,Nirmal,Arts and Science College,FIC-TG-ASC-034,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-035,Manjirapalem College of Education,Telangana,Jogulamba Gadwal,Teacher Education College,FIC-TG-EDU-035,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-036,Godarikonda College of Arts and Science,Telangana,Rajanna Sircilla,Arts and Science College,FIC-TG-ASC-036,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-037,Godarithanda College of Engineering and Technology,Telangana,Nagarkurnool,Engineering College,FIC-TG-ENG-037,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-038,Kinneravanam College of Law,Telangana,Hanumakonda,Law College,FIC-TG-LAW-038,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-039,Peddiguda Institute of Pharmaceutical Sciences,Telangana,Kamareddy,Pharmacy College,FIC-TG-PHM-039,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-040,Godariguda College of Arts and Science,Telangana,Hanumakonda,Arts and Science College,FIC-TG-ASC-040,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-041,Kinneranagaram Arts and Science College,Telangana,Warangal,Arts and Science College,FIC-TG-ASC-041,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-042,Manjirathanda College of Pharmacy,Telangana,Rajanna Sircilla,Pharmacy College,FIC-TG-PHM-042,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-043,Nallamalanagaram Arts and Science College,Telangana,Rangareddy,Arts and Science College,FIC-TG-ASC-043,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-044,Manjirasaradhi Institute of Polytechnic Studies,Telangana,Rajanna Sircilla,Polytechnic College,FIC-TG-POL-044,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-045,Sagarapet College of Engineering,Telangana,Medchal-Malkajgiri,Engineering College,FIC-TG-ENG-045,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-046,Rajakonda College of Arts and Science,Telangana,Nizamabad,Arts and Science College,FIC-TG-ASC-046,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-047,Nallamalapet Institute of Technology,Telangana,Bhadradri Kothagudem,Engineering College,FIC-TG-ENG-047,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-048,Rajagadda Arts and Science College,Telangana,Bhadradri Kothagudem,Arts and Science College,FIC-TG-ASC-048,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-049,Godarikunta Institute of Pharmaceutical Sciences,Telangana,Kumuram Bheem Asifabad,Pharmacy College,FIC-TG-PHM-049,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-050,Musivanam Institute of Technology,Telangana,Kamareddy,Engineering College,FIC-TG-ENG-050,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-051,Nallamalakunta Institute of Technology,Telangana,Nalgonda,Engineering College,FIC-TG-ENG-051,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-052,Sagarathanda Arts and Science College,Telangana,Narayanpet,Arts and Science College,FIC-TG-ASC-052,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-053,Kinnerakonda College of Education,Telangana,Hyderabad,Teacher Education College,FIC-TG-EDU-053,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-054,Bhuvanaguda School of Business and Management,Telangana,Mahabubabad,Management Institute,FIC-TG-MGT-054,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-055,Bhuvanavanam Institute of Technology,Telangana,Jogulamba Gadwal,Engineering College,FIC-TG-ENG-055,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-056,Musisaradhi College of Arts and Science,Telangana,Rangareddy,Arts and Science College,FIC-TG-ASC-056,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-057,Rajapalem College of Law,Telangana,Hanumakonda,Law College,FIC-TG-LAW-057,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-058,Kinnerapalem Institute of Technology,Telangana,Peddapalli,Engineering College,FIC-TG-ENG-058,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-059,Telukunta College of Engineering,Telangana,Warangal,Engineering College,FIC-TG-ENG-059,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-060,Musinagaram College of Nursing,Telangana,Hanumakonda,Nursing College,FIC-TG-NUR-060,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-061,Manjirakonda College of Engineering,Telangana,Nalgonda,Engineering College,FIC-TG-ENG-061,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-062,Godarivanam Institute of Technology,Telangana,Vikarabad,Engineering College,FIC-TG-ENG-062,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-063,Manjirakunta College of Engineering and Technology,Telangana,Vikarabad,Engineering College,FIC-TG-ENG-063,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-064,Rajanagaram College of Arts and Science,Telangana,Hanumakonda,Arts and Science College,FIC-TG-ASC-064,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-065,Bhuvanakunta College of Engineering,Telangana,Jayashankar Bhupalpally,Engineering College,FIC-TG-ENG-065,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-066,Kinneragadda Institute of Technology,Telangana,Sangareddy,Engineering College,FIC-TG-ENG-066,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-067,Godaripalem College of Arts and Science,Telangana,Nirmal,Arts and Science College,FIC-TG-ASC-067,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-068,Sagaraguda Institute of Nursing Sciences,Telangana,Khammam,Nursing College,FIC-TG-NUR-068,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-069,Peddikonda College of Engineering and Technology,Telangana,Suryapet,Engineering College,FIC-TG-ENG-069,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-070,Peddikunta Institute of Technology,Telangana,Suryapet,Engineering College,FIC-TG-ENG-070,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-071,Kinnerapet Institute of Technology,Telangana,Kamareddy,Engineering College,FIC-TG-ENG-071,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-072,Kinnerakunta Arts and Science College,Telangana,Nizamabad,Arts and Science College,FIC-TG-ASC-072,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-073,Telupalem College of Engineering and Technology,Telangana,Mahabubnagar,Engineering College,FIC-TG-ENG-073,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-074,Peddivanam College of Engineering,Telangana,Jogulamba Gadwal,Engineering College,FIC-TG-ENG-074,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-075,Kinneraguda College of Engineering,Telangana,Narayanpet,Engineering College,FIC-TG-ENG-075,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-076,Telugadda Institute of Nursing Sciences,Telangana,Jangaon,Nursing College,FIC-TG-NUR-076,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-077,Kinnerasaradhi Institute of Technology,Telangana,Vikarabad,Engineering College,FIC-TG-ENG-077,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-078,Teluguda College of Engineering and Technology,Telangana,Narayanpet,Engineering College,FIC-TG-ENG-078,2026-27,Provisional,FICTIONAL_DEMO_DATA
+SIM-TG-079,Teluthanda College of Pharmacy,Telangana,Suryapet,Pharmacy College,FIC-TG-PHM-079,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-080,Bhuvanagadda Institute of Technology,Telangana,Kamareddy,Engineering College,FIC-TG-ENG-080,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-081,Sagaravanam College of Arts and Science,Telangana,Kumuram Bheem Asifabad,Arts and Science College,FIC-TG-ASC-081,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-082,Rajathanda Polytechnic College,Telangana,Mahabubabad,Polytechnic College,FIC-TG-POL-082,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-083,Musikonda Institute of Pharmaceutical Sciences,Telangana,Hyderabad,Pharmacy College,FIC-TG-PHM-083,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-084,Musipet College of Engineering and Technology,Telangana,Vikarabad,Engineering College,FIC-TG-ENG-084,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-085,Musiguda Arts and Science College,Telangana,Nagarkurnool,Arts and Science College,FIC-TG-ASC-085,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-086,Nallamalathanda College of Arts and Science,Telangana,Warangal,Arts and Science College,FIC-TG-ASC-086,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-087,Bhuvananagaram Arts and Science College,Telangana,Bhadradri Kothagudem,Arts and Science College,FIC-TG-ASC-087,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-088,Nallamalapalem Institute of Management Studies,Telangana,Kumuram Bheem Asifabad,Management Institute,FIC-TG-MGT-088,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-089,Godarinagaram Teacher Training Institute,Telangana,Medchal-Malkajgiri,Teacher Education College,FIC-TG-EDU-089,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-090,Rajasaradhi Arts and Science College,Telangana,Peddapalli,Arts and Science College,FIC-TG-ASC-090,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-091,Rajakunta College of Engineering,Telangana,Nalgonda,Engineering College,FIC-TG-ENG-091,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-092,Peddipalem Institute of Management Studies,Telangana,Jangaon,Management Institute,FIC-TG-MGT-092,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-093,Manjiranagaram College of Pharmacy,Telangana,Mulugu,Pharmacy College,FIC-TG-PHM-093,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-094,Godarigadda Arts and Science College,Telangana,Rajanna Sircilla,Arts and Science College,FIC-TG-ASC-094,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-095,Peddithanda College of Arts and Science,Telangana,Warangal,Arts and Science College,FIC-TG-ASC-095,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-096,Manjiravanam Polytechnic College,Telangana,Nagarkurnool,Polytechnic College,FIC-TG-POL-096,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-097,Musipalem Arts and Science College,Telangana,Mahabubabad,Arts and Science College,FIC-TG-ASC-097,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-098,Nallamalaguda School of Business and Management,Telangana,Medchal-Malkajgiri,Management Institute,FIC-TG-MGT-098,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-099,Peddigadda College of Education,Telangana,Wanaparthy,Teacher Education College,FIC-TG-EDU-099,2026-27,Active,FICTIONAL_DEMO_DATA
+SIM-TG-100,Peddipet Arts and Science College,Telangana,Sangareddy,Arts and Science College,FIC-TG-ASC-100,2026-27,Active,FICTIONAL_DEMO_DATA

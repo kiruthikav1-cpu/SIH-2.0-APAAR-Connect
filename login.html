@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Demo login | EduVeritas</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/auth.js" defer></script>
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-brand-panel">
+      <a class="brand login-brand" href="login.html"><span class="brand-mark">E</span><span class="brand-copy"><strong>EduVeritas</strong><small>APAAR CONNECT</small></span></a>
+      <div class="login-brand-message"><span class="login-kicker">STUDENT DATA PLATFORM</span><h1>Trustworthy Student Records. Transparent Admissions.</h1><p>EduVeritas is a local demonstration platform for fictional student records, data-quality review, and admission monitoring.</p><div class="login-feature"><span>✓</span> A connected demo workflow across five pages</div><div class="login-feature"><span>✓</span> Fictional sample records stored in this browser</div></div>
+      <span class="login-footnote">EDUVERITAS · LOCAL DEMO</span>
+    </section>
+    <section class="login-form-panel">
+      <form class="login-form" id="login-form" novalidate>
+        <span class="login-icon">E</span><p class="eyebrow">WELCOME BACK</p><h2>Sign in to your workspace</h2><p class="login-form-subtitle">Use the demo credentials below to explore the prototype.</p>
+        <div class="demo-credentials"><strong>Demo credentials</strong><span>Email: <code>demo@sih.local</code></span><span>Password: <code>SIHdemo2026</code></span></div>
+        <label class="form-field" for="login-email">Email address<input id="login-email" name="email" type="email" autocomplete="username" placeholder="you@example.com" required></label>
+        <label class="form-field" for="login-password">Password<input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required></label>
+        <p class="form-error hidden" id="login-error" role="alert"></p>
+        <button class="button button-primary login-submit" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        <p class="login-security-note"><strong>Demo authentication only.</strong> This client-side sign-in is for navigation demonstration and is not production security. Do not enter real or sensitive information.</p>
+        <p class="login-demo-warning">No real student database, APAAR service, or government system is connected.</p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

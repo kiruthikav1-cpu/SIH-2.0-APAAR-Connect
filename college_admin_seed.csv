@@ -1,0 +1,6 @@
+username,display_name,role,state,institution_id,institution_name,email,account_status,credential_setup,data_classification
+college_admin_tn_demo,Demo College Admin TN (Fictional),college_admin,Tamil Nadu,SIM-TN-001,Mathikodi School of Business and Management,college.admin.tn@apaar-demo.example,pending_activation,SET_AT_IMPORT_TIME,FICTIONAL_DEMO_DATA
+college_admin_kl_demo,Demo College Admin KL (Fictional),college_admin,Kerala,SIM-KL-001,Sreethalam Institute of Technology,college.admin.kl@apaar-demo.example,pending_activation,SET_AT_IMPORT_TIME,FICTIONAL_DEMO_DATA
+college_admin_ap_demo,Demo College Admin AP (Fictional),college_admin,Andhra Pradesh,SIM-AP-001,Arunapeta College of Pharmacy,college.admin.ap@apaar-demo.example,pending_activation,SET_AT_IMPORT_TIME,FICTIONAL_DEMO_DATA
+college_admin_ka_demo,Demo College Admin KA (Fictional),college_admin,Karnataka,SIM-KA-001,Shimshakote College of Arts and Science,college.admin.ka@apaar-demo.example,pending_activation,SET_AT_IMPORT_TIME,FICTIONAL_DEMO_DATA
+college_admin_tg_demo,Demo College Admin TG (Fictional),college_admin,Telangana,SIM-TG-001,Rajapet College of Engineering and Technology,college.admin.tg@apaar-demo.example,pending_activation,SET_AT_IMPORT_TIME,FICTIONAL_DEMO_DATA

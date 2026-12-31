@@ -13,8 +13,11 @@ To simplify document verification by identifying missing or incomplete informati
 - Help improve document completeness.
 
 ## Technologies Used
-[Add the programming languages, frameworks and tools actually used in this project.]
-
+- HTML
+- CSS
+- JavaScript
+- Python
+- Flask
 ## Project Purpose
 This project aims to make student document verification easier, faster and more organized.
 
